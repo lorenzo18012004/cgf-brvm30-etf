@@ -1,13 +1,13 @@
 {
   "annee": 2026,
-  "scraped_at": "2026-12-18T20:53:38",
+  "scraped_at": "2026-12-25T21:44:37",
   "dividendes": [
     {
       "nom_sika": "LOTERIE NATIONALE DU BENIN",
       "ticker": "LNBB",
       "date_detach": null,
       "montant": 164.0,
-      "rendement": 4.49
+      "rendement": 4.51
     }
   ],
   "historique": {
@@ -130,12 +130,6 @@
       "2023": 206.0,
       "2024": null,
       "2025": 202.0
-    },
-    "SGBC": {
-      "2022": 1107.0,
-      "2023": 1547.0,
-      "2024": 1639.0,
-      "2025": 2293.0
     },
     "SCRC": {
       "2022": 69.0,
